@@ -1,3 +1,6 @@
 Good Morning 
 Welecome to git lab
+<<<<<<< Updated upstream
 This is third experiment
+=======
+>>>>>>> Stashed changes
